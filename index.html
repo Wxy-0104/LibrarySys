@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>图书馆管理系统</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>图书馆管理系统</h1>
+
+    <section class="auth">
+      <h2>管理员登录</h2>
+      <div class="auth-row">
+        <label>
+          账号
+          <input id="usernameInput" type="text" placeholder="wxy" />
+        </label>
+        <label>
+          密码
+          <input id="passwordInput" type="password" placeholder="0104" />
+        </label>
+        <button id="loginBtn">登录</button>
+        <button id="logoutBtn" class="ghost">退出</button>
+        <span id="authStatus" class="status-text">未登录</span>
+      </div>
+    </section>
+
+    <section class="form">
+      <label>
+        书名
+        <input id="titleInput" type="text" placeholder="请输入书名" />
+      </label>
+      <button id="addBtn">添加</button>
+    </section>
+
+    <section class="search">
+      <label>
+        搜索
+        <input id="searchInput" type="text" placeholder="按书名搜索" />
+      </label>
+      <button id="clearSearchBtn" class="ghost">清空</button>
+    </section>
+
+    <section class="stats">
+      <div id="statsTotal">总数: 0</div>
+      <div id="statsAvailable">在馆: 0</div>
+      <div id="statsBorrowed">借出: 0</div>
+      <div id="statsVisible">当前显示: 0</div>
+    </section>
+
+    <section class="list">
+      <h2>图书列表</h2>
+      <ul id="bookList"></ul>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
